@@ -1,0 +1,41 @@
+
+<h2 id="count">0</h2>
+
+<button onclick="increase()">Increase</button>
+<button onclick="decrease()">Decrease</button>
+<button onclick="reset()">Reset</button>
+
+<script>
+let number = 0;
+
+function update() {
+    document.getElementById("count").innerHTML = number;
+
+    if (number > 0) {
+        document.getElementById("count").style.color = "green";
+    }
+    else if (number < 0) {
+        document.getElementById("count").style.color = "red";
+    }
+    else {
+        document.getElementById("count").style.color = "black";
+    }
+}
+
+function increase() {
+    number++;
+    update();
+}
+
+function decrease() {
+    number--;
+    update();
+}
+
+function reset() {
+    number = 0;
+    update();
+}
+</script>
+
+

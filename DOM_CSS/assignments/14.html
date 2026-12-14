@@ -1,0 +1,13 @@
+
+<p id="first">Hello World</p>
+
+<p id="second">JavaScript is interesting</p>
+
+<button onclick="copyText()">Copy Text</button>
+
+<script>
+function copyText() {
+    document.getElementById("first").innerHTML =
+        document.getElementById("second").innerHTML;
+}
+</script>
