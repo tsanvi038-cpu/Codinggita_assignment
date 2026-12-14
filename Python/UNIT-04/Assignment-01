@@ -1,0 +1,165 @@
+# question no.----------1 
+# student_details = ["Aarav", 18, "B.Tech", 1]
+# print("student details:" , student_details)
+# print("Data type:", type(student_details))
+# print("Number of elements:",len(student_details))
+
+# # question no.----------2
+# languages = ["Python", "Java", "C", "C++", "JavaScript", "PHP"]
+# print("first element",languages[0])
+# print("Third element:", languages[2])
+# print("last element:", languages[5])
+# print("second-last element:", languages[-2])
+# print("Element at index -4" , languages[-4])
+
+# # question no.----------3
+# cities = ["Delhi", "Mumbai", "Pune", "Jaipur", "Surat", "Kolkata"]
+
+# cities[1] = "Ahmedabad"
+# cities[-1] = "Chennai"
+
+# print("Updated cities:", cities)
+
+# text = "Python"
+# print("Original string:", text)
+
+# # question no.----------4
+# numbers = [10, 20, 30, 40, 50, 60, 70, 80]
+# print("first four:" , numbers[0:4])
+# print("Index 2 to 5:", numbers[2:6])
+# print("Last three: " , numbers[-3:])
+# print("Alternate elements:" , numbers[::2])
+# print("Reverse: ",numbers[::-1])
+
+# # question no.----------5
+# numbers = [8, 12, 16, 20, 24]
+# print("using for loop")
+# for i in range(len(numbers)):
+#     print("index",i ,":",numbers[i])
+
+# print("using while loop")
+# i=0
+# while i < len(numbers):
+#     print("index",i,":",numbers[i])
+#     i+=1
+    
+# # question no.----------6
+# marks = [78, 85, 92, 66, 89]
+# total=0
+# for i in marks:
+#     total+=i
+# print("total marks:" , total)
+# print("average marks" , total/5)
+     
+# # question no.----------7
+# digits = [1, 2, 3, 4, 5, 6]
+# result=""
+# for i in digits [::-1]:
+#     result+=str(i)
+#     print("reverse number",result)
+    
+# # question no.----------8
+# numbers = [1, 2, 3, 4, 5, 6, 7, 8]
+
+# result = ""
+
+# for i in numbers[::-1]:
+#     if i % 2 == 0:
+#         result += str(i)
+
+# print("Even numbers in reverse order:", result)
+
+
+# # question no.----------9
+# numbers = [10, -4, 0, 8, -2, 0, 5]
+# positive=0
+# negative=0
+# zero=0
+# for i in numbers:
+#     if i>0:
+#         positive+=1
+#     elif i<0:
+#         negative+=1
+#     else:
+#         zero+=1
+# print("Positive numbers:", positive)
+# print("Negative numbers:", negative)
+# print("Zeros:", zero)        
+        
+# # question no.----------10
+# numbers = [3, 8, 1, 6, 9, 4]
+# even=[]
+# odd=[]
+# for i in numbers:
+#     if i%2==0:
+#         even=even+[i]
+#     else:
+#         odd=odd+[i]
+# print("even list:",even)
+# print("odd list:",odd)        
+            
+ # question no.----------11
+
+# numbers = [14, 5, 29, -3, 18, 10]
+# largest=numbers[0]
+# smallest=numbers[0]
+# for num in numbers:
+#     if num  >largest:
+#         largest=num
+#     if num< smallest:
+#         smallest=num
+# print("largest :",largest)
+# print("smallest :",smallest)        
+        
+ # question no.----------12
+
+# first = [1, 2, 3, 2, 1]
+# second = [1, 2, 2, 3]
+# new_first=first[::-1]
+# new_second=second[::-1]
+# if first==new_first:
+#     print("first list is a palindrome: true")
+# else:
+#     print("first list is a palindrome: false") 
+# if second==new_second:
+#     print("second list is a palindrome: true")
+# else:
+#     print("second list is a palindrome: false")
+   
+       
+# question no.----------13
+# first = [10, 20, 30, 40]
+# second = [10, 20, 30, 40]
+# third = [10, 20, 40, 30]
+# if first==second:
+#     print("first == second: True")
+# if first!=third:
+#     print("first == third: False")
+# if second !=third:
+#     print("second == third: False") 
+    
+# question no.----------14
+# first = []
+# second = []
+# third = first
+# print("first == second",first==second)
+# print("first is second", first is second)
+# print("first == third",first==third)
+# print("first is third", first is third)
+# == this compares the value and is opreator compress the value.
+
+# question no.----------15
+# numbers = [2, 4, 2, 5, 4, 6, 5, 7]
+
+# unique = []
+
+# for i in numbers:
+#     if i not in unique:
+#         unique = unique + [i]
+
+# print("Original list:", numbers)
+# print("List without duplicates:", unique)
+
+ 
+    
+    
