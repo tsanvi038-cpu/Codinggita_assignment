@@ -1,0 +1,484 @@
+# question no.-----------------1 
+text = "python"
+
+print("p" in text)
+print("P" in text)
+print("tho" in text)
+print("java" in text)
+# True 
+# False
+# True
+# False
+
+# question no.-----------------2
+numbers = [10, 20, 30, 40, 50]
+
+print(10 in numbers)
+print(25 in numbers)
+print(50 in numbers)
+print(10 not in numbers)
+# True 
+# False
+# True
+# False
+
+# question no.-----------------3
+a = "Good"
+b = "Morning"
+
+print(a + b)
+print(a + " " + b)
+# GoodMorning
+# Good Morning  
+
+# question no.-----------------4
+first = [1, 2]
+second = [3, 4]
+
+result = first + second
+
+print(result)
+print(first)
+print(second)
+[1,2,3,4]
+[1,2]
+[3,4]
+
+# question no.-----------------5
+numbers = []
+
+numbers.append(10)
+numbers.append(20)
+numbers.append(30)
+
+print(numbers)
+print(len(numbers))
+# [10,20,30]
+# 3
+  
+# question no.-----------------6
+details = []
+
+details.append("Aarav")
+details.append(18)
+details.append(True)
+details.append(75.5)
+
+print(details)
+print(type(details[1]))
+print(type(details[2]))
+# ["Aarav",18,True,75.5]
+# <class 'int'>
+# <class "bool">
+
+# question no.-----------------7
+a = 10
+b = a
+
+b += 1
+
+print(a)
+print(b)
+# 10
+# 11
+
+# question no.-----------------8
+first = [1, 2, 3]
+second = first
+
+second += [4]
+
+print(first)
+print(second)
+print(first is second)
+# [1, 2, 3]
+# [1,2,3,4]
+# True
+
+# question no.-----------------9
+first = [5, 10, 15]
+second = first
+
+second.append(20)
+
+print(first)
+print(second)
+print(id(first) == id(second))
+
+# [5,10,15]
+# [5,10,15,20]
+# true
+
+# question no.-----------------10
+first = [1, 2, 3]
+second = first.copy()
+
+second.append(4)
+
+print(first)
+print(second)
+print(first is second)
+print(first == second)
+# [1, 2, 3]
+# [1, 2, 3,4]
+# False
+# False
+
+# question no.-----------------11
+first = ["red", "green", "blue"]
+second = first.copy()
+
+print(first == second)
+print(first is second)
+print(id(first) == id(second))
+# True
+# False
+# False
+
+# question no.-----------------12
+numbers = [10, 30, 40]
+
+numbers.insert(1, 20)
+numbers.insert(0, 5)
+
+print(numbers)
+# [5,10,20,30,40]
+
+# question no.-----------------13
+numbers = [0, 1]
+
+numbers.insert(5, 2)
+
+print(numbers)
+print(numbers[2])
+# [0, 1, 2]
+# 2
+
+# question no.-----------------14
+first = [1, 2]
+second = [3, 4]
+
+first.extend(second)
+
+print(first)
+print(second)
+# [1,2]
+# [1,2,3,4]
+
+# question no.-----------------15
+numbers = []
+
+numbers.extend([1, 2])
+numbers.extend([[3, 4]])
+
+print(numbers)
+print(len(numbers))
+print(numbers[2])
+# [1,2,[3,4]]
+# 3
+# [3,4]
+
+# question no.-----------------16
+numbers = [10, 20, 30, 40]
+
+removed = numbers.pop()
+
+print(numbers)
+print(removed)
+# [10,20,30,40]
+# 40
+
+# question no.-----------------17
+numbers = [10, 20, 30, 40, 50]
+
+removed = numbers.pop(1)
+
+print(numbers)
+print(removed)
+[10,20,30,40,50]
+20
+
+# question no.-----------------18
+numbers = [1, 2, 2, 3, 2, 4]
+
+numbers.remove(2)
+
+print(numbers)
+print(numbers.count(2))
+[1,2,3,2,4]
+3
+
+# question no.-----------------19
+numbers = [10, 20, 30, 40, 50]
+
+del numbers[1]
+
+print(numbers)
+
+[10,30,40,50]
+
+# question no.-----------------20
+numbers = [10, 20, 30, 40, 50, 60]
+
+del numbers[1:4]
+
+print(numbers)
+# [10,50,60] 
+
+# question no.-----------------21
+numbers = [1, 2, 3, 4]
+
+numbers.clear()
+
+print(numbers)
+print(len(numbers))
+# []
+# 0
+
+# question no.-----------------22
+numbers = [10, 20, 30, 20, 40]
+
+print(numbers.index(20))
+print(numbers.index(40))
+# 1
+# 4
+
+# question no.-----------------23
+numbers = [1, 2, 3, 3, 3, 4, 4, 5]
+
+print(numbers.count(3))
+print(numbers.count(4))
+print(numbers.count(7))
+# 3
+# 2
+# 0
+
+# question no.-----------------24
+numbers = [20, 10, 5, 10, 13, 34]
+numbers.sort()
+print(numbers)
+
+words = ["ball", "apple", "cat"]
+words.sort()
+print(words)
+# [5,10,10,13,20,34]
+# ["apple","ball","cat"]
+
+# question no.-----------------25
+first = [5, 2, 8, 1]
+
+first.sort()
+print(first)
+
+first.reverse()
+print(first)
+
+second = [5, 2, 8, 1]
+second.reverse()
+print(second)
+# [1,2,5,8]
+# [8,5,2,1]
+# [1,8,2,5]
+
+# question no.-----------------26
+word = input("Enter a word: ")
+char = input("Enter a character: ")
+
+if char in word:
+    print(char, "is present in", word + ".")
+else:
+    print(char, "is not present in", word + ".")
+
+# word=Adarsh
+# char=A   
+# A is present in Adarsh .
+    
+# question no.-----------------27
+numbers = [12, 25, 38, 45, 50, 63]
+
+num = int(input("Enter a number: "))
+
+if num in numbers:
+    print(num, "is present in the list.")
+else:
+    print(num, "is not present in the list.")
+    
+# num=50
+# 50 is present in the list.     
+    
+# question no.-----------------28
+first_name=(input("enter your first name"))
+last_name=(input("enter your last name"))
+full_name=first_name + " " + last_name
+print("full_name:",full_name)
+
+# question no.-----------------29
+first = [10, 20, 30]
+second = [40, 50, 60]
+combine=first + second
+print(first)
+print(second)
+print(combine)
+
+# question no.-----------------30
+n=int(input("how many numbers do you want to enter ?"))
+numbers=[]
+for i in range(1,n+1):
+    num=int(input(f"enter {i}-number:"))
+    numbers.append(num)
+    
+    print(f"final list: {numbers}")
+    print(f"total elements:{len(numbers)}")
+
+# question no.-----------------31
+student_name=int(input("enter how many student do you want? :"))
+string=[]
+for i in range(1,student_name+1):
+    string_name=str(input(f"enter student {i} name :"))
+    string.append(string_name)
+    print(f"student names: {string}")
+
+# question no.-----------------32
+n=int(input("how many numbers do you want ?:"))
+store=[]
+even_list=[]
+for i in range(1,n+1):
+    num=int(input(f"enter number {i} :"))
+    store.append(num)
+    if num %2==0:
+        even_list.append(num)
+    print(f"original list : {store}")
+    print(f"even numbers : {even_list}")
+    
+# question no.-----------------33
+first = [10, 20, 30]
+second = first
+first.append(40)
+print("first list:",first)
+print("second list:",second)
+print("same object",first is second)
+
+# question no.-----------------34
+original = [2, 4, 6, 8]
+copy=original.copy()
+copy.append(10)
+print("original list:",original)
+print("copied list :",copy)
+print(id(original)==id(copy))
+
+# question no.-----------------35
+original = [[1, 2], [3, 4]]
+copied = original.copy()
+copied[0].append(5)
+copied[1]=[7,8]
+print("Original:", original)
+print("Copied:", copied)
+
+# question no.-----------------36
+numbers = [10, 20, 40, 50]
+n=int(input("enter a number :"))
+index=int(input("enter a index"))
+numbers.insert(index,n)
+print(numbers)
+
+# question no.-----------------37
+names = ["Riya", "Aman", "Karan"]
+name=str(input("enter your name:"))
+names.insert(0,name)
+print("updated names:",names)
+
+# question no.-----------------38
+morning_batch = ["Aarav", "Riya", "Kabir"]
+evening_batch = ["Meera", "Dev"]
+morning_batch.extend(evening_batch)
+print("morning batch:",morning_batch)
+print("evening batch:",evening_batch)
+    
+# question no.-----------------39
+numbers=[]
+numbers.extend([10,20])
+numbers.extend([30,40,50])
+print("final list:",numbers)
+print("length:",len(numbers))
+    
+# question no.-----------------40
+numbers=[10,20,30,40,50]
+removed=numbers.pop()
+print("updated list :", numbers)
+print("Removed value:", removed)
+
+# question no.-----------------41
+numbers = [5, 10, 15, 20, 25, 30]
+index=int(input("enter index to remove:"))
+removed=numbers.pop(index)
+print("removed value :",removed)
+print("updated list",numbers)
+
+# question no.-----------------42
+numbers = [10, 20, 30, 20, 40, 20]
+n=int(input("enter value to remove:"))
+remove=numbers.remove(n)
+print("updated list:",numbers)
+
+# question no.-----------------43
+numbers=[10,20,30,40,50,60,70]
+del numbers[1]
+del numbers[2:4]
+print("final list:",numbers)    
+
+# question no.-----------------44
+subjects = ["Python", "Maths", "English", "Physics"]
+
+subjects.clear()
+
+print("Subjects:", subjects)
+print("Length:", len(subjects))
+    
+# question no.-----------------45
+numbers = [12, 25, 18, 25, 30, 25]
+n=int(input("enter a num:"))
+print("First occurrence index:",numbers.index(n))
+ 
+# question no.-----------------46
+numbers = [2, 4, 2, 6, 2, 8, 4, 10]
+n=int(input("enter number:"))
+print(f"{n} occurs",numbers.count(n),"times.")
+    
+# question no.-----------------47
+numbers = [45, 12, 78, 23, 9, 56]
+print("Ascending order :",numbers.sort())
+numbers.sort(reverse=True)
+print("descending order:",numbers.reverse())
+    
+# question no.-----------------48
+names = ["Rohan", "Aman", "Meera", "Karan", "Asha"]
+print("Sorted names:",names.sort())
+
+# question no.-----------------49
+numbers = [10, 30, 20, 50, 40]
+print("Before reverse",numbers)
+numbers.reverse()
+print("After reverse",numbers)
+
+# question no.-----------------50
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+print("First element:", matrix[0][0])
+
+matrix[0][0] = 10
+
+print("Updated matrix:", matrix)
+
+print("Matrix elements:")
+
+for row in matrix:
+    for col in row:
+        print(col)
+
+
+
+
